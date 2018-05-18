@@ -41,13 +41,19 @@ My app is a solution
 
 * **Data source:** Can I Eat It? API and USDA Food Composition Databases to analyze nutrition facts, Food API and Recipe API to provide recipes.
 
-# **Option 4:** Exchange stuff  
-_This is a web app will _
+***
 
-* **Problem statement:** 
+# **Option 4 (optional):** Exchange stuff  
+_This is a web app will allow people to get away stuff they don't need, and get something useful in return_
 
-* **Target audience:**
+* **Problem statement:** We have a lot of stuff that we don't use (either an old tv or a new piece of cloth that just does not fit). Ther are a lot of apps that let you sell these things; however, I plan to create an app with no money transactions involved at all. There are several reasons for this approach: I don't like to deal with money; I have troubles evaluating the price of old stuff I want to sell; I have plenty of old stuff I would love to get rid of, but I feel very uncomfortable asking money for it as I consider it to be junk (there are a lot of platforms on web where people just give away things for free, but isn't it better to get smth that you need, even if it is smth small, in return).
 
-* **Solution proposal:**
+* **Target audience:** Anyone who wants to get rid of stuff they don't need profitably but feels awkward to ask money for their goods.
 
-* **Data source:** 
+* **Solution proposal:** The idea is pretty simple. This app provides a marketplace, where people have profiles with a list of stuff they want to give away (and optionally a description of stuff they would like to get in return). People can search the marketplace to find what they need and propose a barter. It can be either accepted or declined. People can communicate in this app and arrange the details of a barter. 
+
+* **Data source:** Amazon Product Advertising API
+
+***
+
+_P.S All project options support the page and the number of roles requirements (some even exceed the requirements for one team member) which are clear from the solution proposals. The more detailed interface and functionality descriptions will be provided when the development of the app starts (and when we proceed through the course and get required knowledge to accomplish our ideas)_  
