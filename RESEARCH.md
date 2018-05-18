@@ -43,7 +43,7 @@ My app is a solution
 
 ***
 
-# **Option 4 (optional):** Exchange stuff  
+# **Option 4 (optional):** Exchange Stuff  
 _This is a web app will allow people to get away stuff they don't need, and get something useful in return_
 
 * **Problem statement:** We have a lot of stuff that we don't use (either an old tv or a new piece of cloth that just does not fit). Ther are a lot of apps that let you sell these things; however, I plan to create an app with no money transactions involved at all. There are several reasons for this approach: I don't like to deal with money; I have troubles evaluating the price of old stuff I want to sell; I have plenty of old stuff I would love to get rid of, but I feel very uncomfortable asking money for it as I consider it to be junk (there are a lot of platforms on web where people just give away things for free, but isn't it better to get smth that you need, even if it is smth small, in return).
